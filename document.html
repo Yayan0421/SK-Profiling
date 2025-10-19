@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Requirement Verification</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: white;
+    }
+    .header {
+      background-color: #0928D5;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .container {
+      background-color: #d9d9d9;
+      padding: 40px;
+      margin: 40px auto;
+      width: 80%;
+      border-radius: 30px;
+      position: relative;
+    }
+    .progress {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 40px;
+    }
+    .progress-line {
+      height: 4px;
+      background: black;
+      position: absolute;
+      top: 90px;
+      left: 40px;
+      right: 40px;
+      z-index: 1;
+    }
+    .progress-circle {
+      width: 20px;
+      height: 20px;
+      background: white;
+      border: 3px solid black;
+      border-radius: 50%;
+      z-index: 2;
+    }
+    .progress-circle.active {
+      background: black;
+    }
+    .title {
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+    .uploads {
+      display: flex;
+      justify-content: space-around;
+    }
+    .upload-box {
+      text-align: center;
+    }
+    .upload-icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .upload-btn {
+      display: inline-block;
+      padding: 5px 10px;
+      border: 2px solid black;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+    .next-button {
+      position: absolute;
+      right: 40px;
+      bottom: 20px;
+      background-color: green;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">Requirement Verification</div>
+
+  <div class="container">
+    <div class="title">Uploading data</div>
+
+    <div class="progress">
+      <div class="progress-circle"></div>
+      <div class="progress-circle active"></div>
+      <div class="progress-circle"></div>
+      <div class="progress-circle"></div>
+    </div>
+    <div class="progress-line"></div>
+
+    <div class="uploads">
+      <div class="upload-box">
+        <div class="upload-icon">☁️⬆️</div>
+        <div class="upload-btn">Upload<br>Livebirth</div>
+      </div>
+      <div class="upload-box">
+        <div class="upload-icon">☁️⬆️</div>
+        <div class="upload-btn">Upload<br>ID</div>
+      </div>
+      <div class="upload-box">
+        <div class="upload-icon">☁️⬆️</div>
+        <div class="upload-btn">Upload<br>Signature</div>
+      </div>
+      <div class="upload-box">
+        <div class="upload-icon">☁️⬆️</div>
+        <div class="upload-btn">Upload<br>selfie</div>
+      </div>
+    </div>
+
+    <a href="dashborad.html"><button class="next-button">Next</button></a>
+  </div>
+</body>
+</html>

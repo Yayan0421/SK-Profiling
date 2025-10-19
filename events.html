@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SK Profiling Events</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      background-color: #0019d4;
+    }
+    body {
+      display: flex;
+      background-color: #fff;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .sidebar {
+      width: 250px;
+      background-color: #d9d9d9;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+      position: fixed;
+      left: -250px;
+      top: 0;
+      height: 100%;
+      transition: left 0.5s ease-in-out;
+    }
+    .sidebar.active {
+      left: 0;
+    }
+    .logo {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+    .logo img {
+      width: 50px;
+    }
+    .logo-text {
+      font-size: 14px;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 30px;
+    }
+    nav a {
+      text-decoration: none;
+      color: black;
+      font-size: 30px;
+    }
+    .join-games {
+      margin-top: 30px;
+      font-size: 20px;
+    }
+    .join-games p{
+        font-size: 30px;
+        gap: -10;
+    }
+    .join-games ul {
+      list-style: none;
+      padding-left: 20px;
+    }
+    .logout-button {
+      background-color: #0019d4;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 30px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .main-content {
+      margin-left: 250px;
+      flex: 1;
+      padding: 40px;
+      overflow-y: auto;
+      transition: margin-left 0.5s ease-in-out;
+    }
+    .sidebar:not(.active) ~ .main-content {
+      margin-left: 0;
+    }
+    .events-banner {
+      background-color: #0019d4;
+      border-radius: 40px;
+      padding: 30px;
+      margin-bottom: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: white;
+      font-size: 20px;
+    }
+    .events-section h2 {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+    .event-post {
+      display: flex;
+      gap: 20px;
+      background: #f5f5f5;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    .event-post img {
+      width: 100px;
+      height: auto;
+      border-radius: 10px;
+    }
+    .event-post p {
+      font-size: 14px;
+    }
+    .trigger-button {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 999;
+      padding: 5px 10px;
+      background: #0019d4;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .menu-icon {
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+  <button class="trigger-button" onclick="toggleSidebar()">
+    <span class="menu-icon">☰</span>
+  </button>
+  <div class="sidebar" id="sidebar">
+    <div class="logo">
+      <img src="sk.png" alt="SK Logo">
+      <div class="logo-text">SK Profiling<br>System</div>
+    </div>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Profile</a>
+      <a href="#">Members</a>
+      <a href="#">Events</a>
+      <a href="#">Settings</a>
+    </nav>
+    <div class="join-games">
+      <p>Join Games</p>
+      <ul>
+        <a href="joinform.html"><li>➤ Basketball</li></a>
+        <a href="joinform.html"><li>➤ Volleyball</li></a>
+        <a href="joinform.html"><li>➤ Badminton</li></a>
+        <a href="joinform.html"><li>➤ Mobile Legends</li></a>
+        <a href="joinform.html"><li>➤ Swimming</li></a>
+        <a href="joinform.html"><li>➤ Athletic Run</li></a>
+      </ul>
+    </div>
+    <button class="logout-button">Log out</button>
+  </div>
+  <div class="main-content">
+    <p>SK ID NO. 12130349422 <span style="color: green;">● Active</span></p>
+    <div class="events-banner">
+      <h1>Events</h1>
+      <img src="https://cdni.iconscout.com/illustration/premium/thumb/event-management-5690966-4751160.png" alt="Events" width="150">
+    </div>
+    <div class="events-section">
+      <h2>Last Year events</h2>
+      <div class="event-post">
+        <img src="volleyball.jpg" alt="Last Year Event">
+        <p>Yohooey! Activity 2 out of 3 is completed... The SK Council of Libas is grateful to the youth who gave their time and efforts...</p>
+      </div>
+
+      <h2>Upcoming Events</h2>
+      <div class="event-post">
+       <h1>june 1 2025</h1> <img src="volleyball.jpg" alt="Volleyball">
+        <p><strong>Sports Tournament 2024:</strong> Register now for a Fiesta of Wellness and Fun!</p>
+      </div>
+      <div class="event-post">
+        <img src="swimming.jpg" alt="Swimming">
+        <p><strong>Sports Tournament 2024:</strong> Register now for a Fiesta of Wellness and Fun!</p>
+      </div>
+      <div class="event-post">
+        <img src="basketballl.jpg" alt="Badminton">
+        <p><strong>Sports Tournament 2024:</strong> Register now for a Fiesta of Wellness and Fun!</p>
+      </div>
+      <div class="event-post">
+        <img src="running.jpg">
+        <p><strong>Sports Tournament 2024:</strong> Register now for a Fiesta of Wellness and Fun!</p>
+      </div>
+      <div class="event-post">
+        <img src="basketballl.jpg" alt="Athletic Run">
+        <p><strong>Sports Tournament 2024:</strong> Register now for a Fiesta of Wellness and Fun!</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById('sidebar');
+      sidebar.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

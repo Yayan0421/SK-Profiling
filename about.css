@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: #222;
+}
+
+.header {
+  background-color: #0a148c;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  font-size: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: large;
+  gap: 20px;
+  
+}
+span{
+    font-size: 50px;
+}
+.logo img {
+  width: 120px;
+  height: 120px;
+}
+
+.logo span {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.nav .active {
+  border-bottom: 2px solid white;
+}
+
+.nav .login {
+  background-color: #32cd32;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.hero {
+  background: #0a148c;
+  padding: 60px 0;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  flex-wrap: wrap;
+  margin-left: 70px;
+}
+
+.about .text {
+  flex: 1 1 60%;
+  max-width: 600px;
+}
+
+.about .text h2 {
+  color: #0a148c;
+  font-weight: bold;
+  font-size: 43px;
+  margin-bottom: 10px;
+}
+
+.about .text p {
+  font-size: 22px;
+  line-height: 1.6;
+  color: black;
+}
+
+.about .image {
+  flex: 1 1 30%;
+  text-align: center;
+}
+
+.about .image img {
+  max-width: 900px;
+  height: auto;
+}

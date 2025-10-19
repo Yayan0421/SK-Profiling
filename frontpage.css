@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0a148c;
+  color: #000;
+}
+
+.custom-shape-divider-bottom-1748756109 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-bottom-1748756109 svg {
+    position: relative;
+    display: block;
+    width: calc(182% + 1.3px);
+    height: 125px;
+}
+
+.custom-shape-divider-bottom-1748756109 .shape-fill {
+    fill: #E9E1E1;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0a148c;
+  color: white;
+  padding: 20px 40px;
+  background-color: #0a148c;
+}
+
+span{
+    font-size: 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+    
+  height: 80px;
+  margin-right: 10px;
+  ;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 40px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.login-btn {
+  background-color: green;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #0a148c, #071068);
+  color: white;
+  padding: 60px 40px;
+  flex-wrap: wrap;
+  
+}
+
+.hero-text {
+  max-width: 50%;
+  margin-left: 30px;
+  
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 25px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+
+}
+
+.read-more {
+  background: green;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero-image img {
+  max-width: 500px;
+  margin-left: 750px;
+  margin-top: -500px;
+  margin-bottom: 100px;
+
+}
+/* Cards Section */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: white;
+  padding: 20px 10px;
+  gap: 20px;
+  
+}
+
+.card {
+  background-color: #efefef;
+  padding: 20px;
+  max-width: 220px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-left: 60px;
+}
+
+.card img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.img1{
+    margin-left: 20px;
+    margin-bottom: 100px;
+}

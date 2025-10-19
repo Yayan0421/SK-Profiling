@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Requirement Verification</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+    }
+
+    .header {
+      background-color: #0019d4;
+      color: white;
+      padding: 30px 0;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 1000px;
+      background: #d9d9d9;
+      margin: 40px auto;
+      border-radius: 40px;
+      padding: 40px;
+    }
+
+    .progress {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .progress div {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: white;
+      border: 2px solid black;
+    }
+
+    .progress div.active {
+      background: black;
+    }
+
+    .progress-line {
+      flex: 1;
+      height: 4px;
+      background: black;
+      margin: 0 10px;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .content {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .left, .right {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .left p, .right p {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .right img {
+      width: 70px;
+      height: auto;
+      margin-right: 15px;
+      border-radius: 8px;
+    }
+
+    .images {
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    .submit-button {
+      display: block;
+      margin: 30px auto 0;
+      padding: 10px 30px;
+      background-color: #008000;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="header">Requirement Verification</div>
+
+  <div class="container">
+    <div class="progress">
+      <div></div>
+      <div class="progress-line"></div>
+      <div></div>
+      <div class="progress-line"></div>
+      <div></div>
+      <div class="progress-line"></div>
+      <div class="active"></div>
+    </div>
+
+    <div class="title">Review your Data</div>
+
+    <div class="content">
+      <div class="left">
+        <p><strong>Name:</strong> Palalon, Kim Ryan D.</p>
+        <p><strong>Age:</strong> </p>
+        <p><strong>Date of Birth:</strong> 09/21/04</p>
+        <p><strong>Father's Name:</strong> Palalon, Joe Marie D.</p>
+        <p><strong>Age:</strong> 50</p>
+        <p><strong>Place of Birth:</strong> Brgy. Libas San Julian E. Samar</p>
+        <p><strong>Home Address:</strong> Brgy. Libas San Julian E. Samar</p>
+        <p><strong>Skills & Talent:</strong> Dacing, Singin, Coding</p>
+        <p><strong>Email Address:</strong> delmontekimryan@gmail.com</p>
+        <p><strong>Contact No.:</strong> 09812638838</p>
+        <p><strong>Hobby:</strong> Leadership & Governance, Environmental Initiatives, Sports & Recreation</p>
+        <p><strong>Course:</strong> BS in Computer Engineering</p>
+        <p><strong>School:</strong> Eastern Samar State University</p>
+      </div>
+
+      <div class="right">
+        <p><strong>Emergency Contact:</strong><br>
+          Wenifreda D. Palalon (Mother) - 09812638838
+        </p>
+        <div class="images">
+          <div>
+            <p>Live Birth:</p>
+            <img src="YOUR_IMAGE_SRC_HERE" alt="Live Birth">
+          </div>
+          <div>
+            <p>Signature:</p>
+            <img src="YOUR_IMAGE_SRC_HERE" alt="Signature">
+          </div>
+          <div>
+            <p>Valid ID:</p>
+            <img src="YOUR_IMAGE_SRC_HERE" alt="Valid ID">
+          </div>
+        </div>
+        <div style="margin-top: 20px;">
+          <p>Selfie:</p>
+          <img src="YOUR_IMAGE_SRC_HERE" alt="Selfie">
+        </div>
+      </div>
+    </div>
+
+    <button class="submit-button">Submit</button>
+  </div>
+</body>
+</html>
